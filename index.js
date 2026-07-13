@@ -25,4 +25,4 @@ const ambilDaftarKandidat = async () => {
 
 cekKoneksiHRD();
 ambilDaftarKandidat();
-//sfa
+//sf
